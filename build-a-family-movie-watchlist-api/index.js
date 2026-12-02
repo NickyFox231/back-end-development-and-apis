@@ -1,11 +1,10 @@
 import express from "express";
 import helmet from "helmet";
+import watchlistRoutes from "./routes/watchlist.js";
+import authRoutes from "./routes/auth.js";
 
-import watchlistRoutes from "./routes/watchlist";
-
-const PORT = process.env.PORT;
 const app = express();
-
+const PORT = process.env.PORT || 3000;
 app.use(helmet());
 app.use(express.json());
 
@@ -14,6 +13,7 @@ app.get("/", (req, res) => {
 });
 
 app.use("/api/watchlist", watchlistRoutes);
+app.use("/api/auth", authRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}...`);

@@ -1,0 +1,9 @@
+{
+  "name": "prime-number-checker",
+  "version": "1.0.0",
+  "description": "Check if a number is prime",
+  "keywords": ["prime", "math", "checker"],
+  "license": "MIT",
+  "author": "freeCodeCamp",
+  "type": "commonjs"
+}
